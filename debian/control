@@ -46,6 +46,7 @@ Package: mtp-server
 Architecture: any
 Depends: ${misc:Depends},
          ${shlibs:Depends},
+         usb-config,
 Description: Small server implementation of MTP.
  Exposes phone storage over MTP.
  .
